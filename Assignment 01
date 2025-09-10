@@ -1,0 +1,74 @@
+##QuestionNo01
+list_1 = []  
+length1 = int(input("Enter length of your list 1: "))
+for i in range(length1):
+    num1 = int(input("Enter number: "))
+    list_1.append(num1)
+
+list_2 = [] 
+length2 = int(input("Enter length of your list 2: "))
+for j in range(length2):
+    num2 = int(input("Enter number: "))
+    list_2.append(num2)
+
+
+sum_of_lists = list_1 + list_2
+print("Merged List:", sum_of_lists)
+sum_of_lists.sort()
+print("sortedlist",sum_of_lists)
+
+
+##QuestionNo02
+smallest = min(sum_of_lists)
+largest = max(sum_of_lists)
+
+print("Smallest number in the list:", smallest)
+print("Largest number in the list:", largest)
+
+
+
+
+
+
+##QuestionNo03
+
+birthday_dict = {
+    "Albert Einstein": "03/14/1879",
+    "Benjamin Franklin": "01/17/1706",
+    "Ada Lovelace": "12/10/1815",
+    "Isaac Newton": "01/04/1643"
+}
+
+print("Welcome to the birthday dictionary. We know the birthdays of:")
+for name in birthday_dict:
+    print(name)
+
+user_name = input("Who's birthday do you want to look up? ")
+
+if user_name in birthday_dict:
+    print(f"{user_name}'s birthday is {birthday_dict[user_name]}.")
+else:
+    print(f"Sorry, we don't have the birthday information for {user_name}.")
+
+
+
+
+
+
+##QuestionNo04
+
+sample_dict = {
+    "name": "Kelly",
+    "age": 25,
+    "salary": 8000,
+    "city": "New york"
+}
+keys = ["name", "salary"]
+
+new_dict = {}
+
+for key in keys:
+    if key in sample_dict:
+        new_dict[key] = sample_dict[key]
+
+print(new_dict)
